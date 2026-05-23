@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giridhara Reddy | Backend Developer</title>
+
+  <!-- Google Fonts: Syne (headings) + DM Mono (code accents) + Instrument Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo / Brand -->
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>GR<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Hamburger for mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"         class="nav-link">About</a></li>
+        <li><a href="#skills"        class="nav-link">Skills</a></li>
+        <li><a href="#projects"      class="nav-link">Projects</a></li>
+        <li><a href="#internship"    class="nav-link">Experience</a></li>
+        <li><a href="#education"     class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#contact"       class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       1. HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <!-- Animated background grid -->
+    <div class="hero-grid"></div>
+
+    <!-- Floating geometric shapes -->
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+
+    <div class="hero-content">
+      <!-- Eyebrow tag -->
+      <p class="hero-tag fade-up">
+        <span class="tag-dot"></span> Available for Opportunities
+      </p>
+
+      <!-- Main heading with typing effect placeholder -->
+      <h1 class="hero-title fade-up">
+        Hi, I'm <span class="highlight">Giridhara Reddy</span>
+      </h1>
+
+      <!-- Typed role -->
+      <p class="hero-role fade-up">
+        <span class="mono-prefix">$ role =&gt; </span>
+        <span id="typed-text"></span><span class="cursor-blink">|</span>
+      </p>
+
+      <!-- Short bio -->
+      <p class="hero-bio fade-up">
+        A passionate <strong>Backend Developer &amp; Data Enthusiast</strong> skilled in Python,
+        Flask, FastAPI, and data analysis. I build scalable APIs, intelligent systems,
+        and data-driven applications that solve real-world problems.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-actions fade-up">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fa-solid fa-rocket"></i> View My Work
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <i class="fa-solid fa-paper-plane"></i> Get In Touch
+        </a>
+      </div>
+
+      <!-- Social quick links -->
+      <div class="hero-socials fade-up">
+        <a href="https://github.com/giridharreddy111" target="_blank" class="social-icon" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/giridhara-reddy-saragada-57b154307" target="_blank" class="social-icon" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:saragadagiridharareddy@gmail.com" class="social-icon" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       2. ABOUT SECTION
+  ============================================================ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Who I Am</p>
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Avatar / Illustration column -->
+        <div class="about-visual reveal">
+          <div class="avatar-card">
+            <div class="avatar-ring">
+              <div class="avatar-inner">
+                <i class="fa-solid fa-code"></i>
+              </div>
+            </div>
+            <!-- Stats chips -->
+            <div class="stat-chip chip-top">
+              <span class="chip-num">2+</span>
+              <span class="chip-label">Projects Built</span>
+            </div>
+            <div class="stat-chip chip-right">
+              <span class="chip-num">85.7%</span>
+              <span class="chip-label">B.Tech CGPA</span>
+            </div>
+            <div class="stat-chip chip-bottom">
+              <span class="chip-num">4+</span>
+              <span class="chip-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text column -->
+        <div class="about-text reveal">
+          <p>
+            I'm a final-year <strong>B.Tech Computer Science (Data Science)</strong> student at
+            Anil Neerukonda Institute of Technology and Sciences, graduating in 2026 with a
+            strong academic record of <strong>85.7%</strong>.
+          </p>
+          <p>
+            My journey in software development centers around <strong>backend engineering</strong> —
+            crafting robust REST APIs with Flask and FastAPI, designing efficient database schemas
+            with SQLite, and integrating AI/ML capabilities into production-ready systems.
+          </p>
+          <p>
+            Beyond APIs, I have a deep interest in <strong>data analysis</strong>. During my
+            internship at MainFlow Services, I worked with real-world datasets, cleaned and
+            processed data using Pandas &amp; NumPy, and built predictive models with Scikit-learn.
+          </p>
+          <p>
+            I thrive in environments that challenge me to learn, solve complex problems, and
+            ship software that genuinely matters.
+          </p>
+
+          <!-- Key traits -->
+          <div class="about-traits">
+            <span class="trait"><i class="fa-solid fa-check"></i> Fast Learner</span>
+            <span class="trait"><i class="fa-solid fa-check"></i> Problem Solver</span>
+            <span class="trait"><i class="fa-solid fa-check"></i> Detail Oriented</span>
+            <span class="trait"><i class="fa-solid fa-check"></i> Team Player</span>
+          </div>
+
+          <a href="mailto:saragadagiridharareddy@gmail.com" class="btn btn-primary">
+            <i class="fa-solid fa-download"></i> Get In Touch
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. SKILLS SECTION
+  ============================================================ -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">What I Know</p>
+        <h2 class="section-title">Technical <span class="highlight">Skills</span></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Languages -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-terminal skill-cat-icon"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-info">
+                <span>Python</span><span>90%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info">
+                <span>SQL</span><span>75%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web & Frameworks -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-layer-group skill-cat-icon"></i>
+            <h3>Web &amp; Frameworks</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-info">
+                <span>FastAPI</span><span>85%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info">
+                <span>Flask</span><span>82%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info">
+                <span>HTML &amp; CSS</span><span>70%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" data-width="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-screwdriver-wrench skill-cat-icon"></i>
+            <h3>Tools &amp; Platforms</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git</span>
+            <span class="skill-tag"><i class="fa-brands fa-github"></i> GitHub</span>
+            <span class="skill-tag"><i class="fa-solid fa-vial"></i> Postman</span>
+            <span class="skill-tag"><i class="fa-solid fa-file-code"></i> Swagger UI</span>
+            <span class="skill-tag"><i class="fa-solid fa-code"></i> VS Code</span>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-database skill-cat-icon"></i>
+            <h3>Database &amp; AI/ML</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fa-solid fa-server"></i> SQLite</span>
+            <span class="skill-tag"><i class="fa-solid fa-brain"></i> Machine Learning</span>
+            <span class="skill-tag"><i class="fa-solid fa-robot"></i> OpenCV</span>
+            <span class="skill-tag"><i class="fa-solid fa-chart-line"></i> Pandas</span>
+            <span class="skill-tag"><i class="fa-solid fa-calculator"></i> NumPy</span>
+            <span class="skill-tag"><i class="fa-solid fa-flask"></i> Scikit-learn</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. PROJECTS SECTION
+  ============================================================ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">What I've Built</p>
+        <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Task Master -->
+        <div class="project-card reveal">
+          <div class="project-card-inner">
+            <!-- Card top accent -->
+            <div class="project-accent"></div>
+
+            <!-- Header -->
+            <div class="project-header">
+              <div class="project-icon-wrap">
+                <i class="fa-solid fa-list-check"></i>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/giridharreddy111" target="_blank" class="icon-link" aria-label="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Meta -->
+            <p class="project-date">Sep 2025 – Oct 2025</p>
+            <h3 class="project-title">Task Master</h3>
+            <p class="project-tagline">Full-Stack Task Management Application</p>
+
+            <p class="project-desc">
+              A full-featured task management platform that enables users to seamlessly create,
+              update, and delete tasks through an intuitive interface. The application manages
+              20+ task records with structured date-based tracking, helping users stay organized
+              and productive.
+            </p>
+
+            <!-- Impact bullets -->
+            <ul class="project-bullets">
+              <li><i class="fa-solid fa-arrow-right"></i> Supports CRUD operations for 10+ concurrent tasks</li>
+              <li><i class="fa-solid fa-arrow-right"></i> SQLite-backed persistence for 20+ structured records</li>
+              <li><i class="fa-solid fa-arrow-right"></i> Date-based filtering for improved daily task organization</li>
+            </ul>
+
+            <!-- Tech Stack -->
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Flask</span>
+              <span class="stack-tag">SQLite</span>
+              <span class="stack-tag">REST API</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Emo Sense -->
+        <div class="project-card reveal">
+          <div class="project-card-inner">
+            <div class="project-accent accent-gold"></div>
+
+            <div class="project-header">
+              <div class="project-icon-wrap icon-gold">
+                <i class="fa-solid fa-face-smile"></i>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/giridharreddy111" target="_blank" class="icon-link" aria-label="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <p class="project-date">Dec 2025 – Apr 2026</p>
+            <h3 class="project-title">Emo Sense</h3>
+            <p class="project-tagline">Real-Time Emotion Detection & Vision System</p>
+
+            <p class="project-desc">
+              An advanced computer vision system that performs real-time facial emotion recognition,
+              object detection, and text extraction from images — all served through a high-performance
+              FastAPI backend. Combines multiple state-of-the-art AI models into a unified pipeline.
+            </p>
+
+            <ul class="project-bullets">
+              <li><i class="fa-solid fa-arrow-right"></i> Real-time face detection using OpenCV &amp; MediaPipe</li>
+              <li><i class="fa-solid fa-arrow-right"></i> Predicts emotions across 5+ categories via DeepFace</li>
+              <li><i class="fa-solid fa-arrow-right"></i> YOLO object detection + RapidOCR text extraction</li>
+              <li><i class="fa-solid fa-arrow-right"></i> FastAPI endpoints for frame-based inference</li>
+            </ul>
+
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">FastAPI</span>
+              <span class="stack-tag">OpenCV</span>
+              <span class="stack-tag">DeepFace</span>
+              <span class="stack-tag">YOLO</span>
+              <span class="stack-tag">MediaPipe</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. INTERNSHIP / EXPERIENCE SECTION
+  ============================================================ -->
+  <section class="section section-dark" id="internship">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Where I've Worked</p>
+        <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <!-- Timeline dot -->
+          <div class="timeline-dot">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+
+          <!-- Content card -->
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Data Analysis with Python — Intern</h3>
+                <p class="timeline-company">
+                  <i class="fa-solid fa-building"></i>
+                  MainFlow Services and Technologies Pvt. Ltd.
+                </p>
+              </div>
+              <span class="timeline-date">May 2025 – Jun 2025</span>
+            </div>
+
+            <ul class="timeline-bullets">
+              <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Analyzed <strong>3+ real-world datasets</strong> to extract actionable business insights using Python.
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Applied <strong>Pandas &amp; NumPy</strong> for comprehensive data cleaning, transformation, and preprocessing pipelines.
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Built and evaluated <strong>predictive ML models</strong> using Scikit-learn for classification and regression tasks.
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Delivered <strong>4 completed analytical tasks</strong> with visualizations and reports summarizing key findings.
+              </li>
+            </ul>
+
+            <div class="timeline-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Pandas</span>
+              <span class="stack-tag">NumPy</span>
+              <span class="stack-tag">Scikit-learn</span>
+              <span class="stack-tag">Data Visualization</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. EDUCATION SECTION
+  ============================================================ -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">My Background</p>
+        <h2 class="section-title">Education <span class="highlight">Journey</span></h2>
+      </div>
+
+      <div class="education-grid">
+
+        <!-- B.Tech -->
+        <div class="edu-card reveal">
+          <div class="edu-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="edu-content">
+            <span class="edu-badge">2022 – 2026</span>
+            <h3>B.Tech in Computer Science</h3>
+            <p class="edu-spec">Specialization: Data Science</p>
+            <p class="edu-inst">
+              <i class="fa-solid fa-location-dot"></i>
+              Anil Neerukonda Institute of Technology and Sciences
+            </p>
+            <div class="edu-score">
+              <span class="score-label">Aggregate</span>
+              <span class="score-value">85.7%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Intermediate -->
+        <div class="edu-card reveal">
+          <div class="edu-icon edu-icon-secondary">
+            <i class="fa-solid fa-school"></i>
+          </div>
+          <div class="edu-content">
+            <span class="edu-badge">2020 – 2022</span>
+            <h3>Intermediate (MPC)</h3>
+            <p class="edu-spec">Mathematics, Physics, Chemistry</p>
+            <p class="edu-inst">
+              <i class="fa-solid fa-location-dot"></i>
+              Sri Chaitanya Junior College
+            </p>
+            <div class="edu-score">
+              <span class="score-label">Aggregate</span>
+              <span class="score-value">87%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. CERTIFICATIONS SECTION
+  ============================================================ -->
+  <section class="section section-dark" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">My Credentials</p>
+        <h2 class="section-title">Certifications &amp; <span class="highlight">Achievements</span></h2>
+      </div>
+
+      <div class="certs-grid">
+
+        <div class="cert-card reveal">
+          <div class="cert-ribbon">NPTEL</div>
+          <div class="cert-icon"><i class="fa-solid fa-globe"></i></div>
+          <h4>Full Stack Web Development</h4>
+          <p>Comprehensive certification covering frontend and backend web development fundamentals.</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-ribbon">NPTEL</div>
+          <div class="cert-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h4>Internet of Things (IoT)</h4>
+          <p>Covers IoT architecture, protocols, sensors, and connected system design principles.</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-ribbon">NPTEL</div>
+          <div class="cert-icon"><i class="fa-brands fa-cloudflare"></i></div>
+          <h4>Cloud Computing</h4>
+          <p>Core cloud infrastructure, deployment models, and cloud-native service patterns.</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-ribbon">MainFlow</div>
+          <div class="cert-icon"><i class="fa-solid fa-chart-bar"></i></div>
+          <h4>Data Analysis with Python</h4>
+          <p>Hands-on data analysis using Python, Pandas, NumPy, and visualization libraries.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. CONTACT SECTION
+  ============================================================ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Let's Talk</p>
+        <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Left: CTA text -->
+        <div class="contact-left reveal">
+          <p class="contact-intro">
+            I'm actively looking for <strong>full-time opportunities, internships, and freelance projects</strong>.
+            Whether you have a role in mind or just want to say hello — my inbox is always open!
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:saragadagiridharareddy@gmail.com" class="contact-link">
+              <div class="contact-link-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">Email</span>
+                <span class="contact-link-value">saragadagiridharareddy@gmail.com</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+            </a>
+
+            <a href="https://linkedin.com/in/giridhara-reddy-saragada-57b154307" target="_blank" class="contact-link">
+              <div class="contact-link-icon link-icon-blue"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">LinkedIn</span>
+                <span class="contact-link-value">giridhara-reddy-saragada-57b154307</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+            </a>
+
+            <a href="https://github.com/giridharreddy111" target="_blank" class="contact-link">
+              <div class="contact-link-icon link-icon-white"><i class="fa-brands fa-github"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">GitHub</span>
+                <span class="contact-link-value">giridharreddy111</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+            </a>
+
+            <a href="tel:+918341307522" class="contact-link">
+              <div class="contact-link-icon link-icon-green"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">Phone</span>
+                <span class="contact-link-value">+91 83413 07522</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Quick message prompt -->
+        <div class="contact-right reveal">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+              <span class="t-title">contact.py</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="t-keyword">def</span> <span class="t-fn">reach_out</span>():</p>
+              <p class="t-indent"><span class="t-string"># Open to all opportunities</span></p>
+              <p class="t-indent">role = <span class="t-val">"Backend Developer"</span></p>
+              <p class="t-indent">status = <span class="t-val">"Available"</span></p>
+              <p class="t-indent">location = <span class="t-val">"Andhra Pradesh, IN"</span></p>
+              <p class="t-indent"><span class="t-keyword">return</span> {</p>
+              <p class="t-indent2"><span class="t-key">"email"</span>: <span class="t-val">"saragadagiridharareddy"</span></p>
+              <p class="t-indent2"><span class="t-key">"open_to"</span>: <span class="t-val">"Full-time / Freelance"</span></p>
+              <p class="t-indent2"><span class="t-key">"response_time"</span>: <span class="t-val">"&lt; 24 hours"</span></p>
+              <p class="t-indent">}</p>
+              <p>&nbsp;</p>
+              <p><span class="t-comment"># Let's build something great together!</span></p>
+              <p class="t-cursor">reach_out() <span class="blink">▋</span></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-logo">
+        <span class="logo-bracket">&lt;</span>GR<span class="logo-bracket">/&gt;</span>
+      </p>
+      <p class="footer-copy">
+        Designed &amp; Built by <strong>Giridhara Reddy Saragada</strong> · 2026
+      </p>
+      <div class="footer-socials">
+        <a href="https://github.com/giridharreddy111" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/giridhara-reddy-saragada-57b154307" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:saragadagiridharareddy@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
